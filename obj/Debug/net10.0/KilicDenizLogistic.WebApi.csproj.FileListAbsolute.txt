@@ -1,0 +1,7 @@
+C:\Users\pelin\source\repos\KilicDenizLogistic\KilicDenizLogistic.WebApi\obj\Debug\net10.0\KilicDenizLogistic.WebApi.csproj.AssemblyReference.cache
+C:\Users\pelin\source\repos\KilicDenizLogistic\KilicDenizLogistic.WebApi\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\pelin\source\repos\KilicDenizLogistic\KilicDenizLogistic.WebApi\obj\Debug\net10.0\KilicDenizLogistic.WebApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pelin\source\repos\KilicDenizLogistic\KilicDenizLogistic.WebApi\obj\Debug\net10.0\KilicDenizLogistic.WebApi.AssemblyInfoInputs.cache
+C:\Users\pelin\source\repos\KilicDenizLogistic\KilicDenizLogistic.WebApi\obj\Debug\net10.0\KilicDenizLogistic.WebApi.AssemblyInfo.cs
+C:\Users\pelin\source\repos\KilicDenizLogistic\KilicDenizLogistic.WebApi\obj\Debug\net10.0\KilicDenizLogistic.WebApi.csproj.CoreCompileInputs.cache
+C:\Users\pelin\source\repos\KilicDenizLogistic\KilicDenizLogistic.WebApi\obj\Debug\net10.0\KilicDenizLogistic.WebApi.MvcApplicationPartsAssemblyInfo.cache
